@@ -1,8 +1,8 @@
-# Optical Character Recognition (字元影像辨識) 🔍
+# Optical Character Recognition 🔍
 
 A web-based Optical Character Recognition (OCR) project built in 2024 to recognize and extract text characters from images.
 
-🔗 **Live Demo / Project Site:** [https://sites.google.com/view/image-to-text-recognition](https://sites.google.com/view/image-to-text-recognition)
+🔗 **Website:** [https://sites.google.com/view/image-to-text-recognition](https://sites.google.com/view/image-to-text-recognition)
 
 ---
 
@@ -45,7 +45,7 @@ Then visit `http://localhost:8000/ocr.html`.
 
 ---
 
-## 🛠️ Built With
+## 🛠️ Build
 
 * **Frontend:** HTML5, CSS3, JavaScript (`ocr.html`)
 * **Documentation & Showcase:** [Google Sites](https://sites.google.com/view/image-to-text-recognition)
